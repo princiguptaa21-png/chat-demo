@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Business Partner Chat</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+.chat-container {
+    width: 400px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+.chat-header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 15px;
+    font-weight: bold;
+}
+.chat-body {
+    padding: 15px;
+    height: 350px;
+    overflow-y: auto;
+}
+.message {
+    margin-bottom: 12px;
+    max-width: 75%;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.partner {
+    background: #ecf0f1;
+    align-self: flex-start;
+}
+.you {
+    background: #d1f0ff;
+    margin-left: auto;
+}
+.chat-footer {
+    display: flex;
+    border-top: 1px solid #ddd;
+}
+.chat-footer input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+.chat-footer button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+}
+.chat-footer button:hover {
+    background: #219150;
+}
+</style>
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">Business Partner Chat</div>
+    <div class="chat-body">
+        <div class="message partner">Hello, let's discuss the project.</div>
+        <div class="message you">Sure, please share the details.</div>
+        <div class="message partner">We need the final design by Friday.</div>
+    </div>
+    <div class="chat-footer">
+        <input type="text" placeholder="Type a message (demo only)">
+        <button>Send</button>
+    </div>
+</div>
+
+</body>
+</html>
